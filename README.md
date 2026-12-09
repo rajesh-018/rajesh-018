@@ -11,12 +11,12 @@ Final-year B.Tech student at R.V.R. & J.C. College of Engineering with two full-
 - 🎯 Looking for software developer / backend roles and internship opportunities
 
 ## 🛠️ Tech Stack
-**Languages:** Java, Python, JavaScript, SQL, C++
-**Backend:** Spring Boot, Spring Security, JWT, Spring Data JPA, Hibernate, PHP
-**Frontend:** HTML5, CSS3
-**Databases:** MySQL, MongoDB (basics)
-**DevOps & Cloud:** Docker, Kubernetes, Jenkins, AWS, Terraform, Ansible, Linux
-**Tools:** Git, GitHub, Maven, Postman, IntelliJ IDEA, VS Code
+- **Languages:** Java, Python, JavaScript, SQL
+- **Backend:** Spring Boot, Spring Security, JWT, Spring Data JPA, Hibernate, PHP
+- **Frontend:** HTML5, CSS3
+- **Databases:** MySQL, MongoDB (basics)
+- **DevOps & Cloud:** Docker, Kubernetes, Jenkins, AWS, Terraform, Ansible, Linux
+- **Tools:** Git, GitHub, Maven, Postman, IntelliJ IDEA, VS Code
 
 ## 📂 Featured Projects
 - 🔐 [**Job Portal Management System**](https://github.com/rajesh-018/job-portal): Secure REST API with Spring Boot, JWT authentication, role-based access, BCrypt, Spring Data JPA, and MySQL
